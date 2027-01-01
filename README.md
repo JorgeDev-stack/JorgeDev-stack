@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Jesus Dion Jorge, software engineer in Goa, India. .NET, PostgreSQL and applied AI. Rows of data move from an Oracle table to a PostgreSQL table.">
+<img src="assets/hero.svg" width="100%" alt="Jesus Dion Jorge, applied AI and software engineer. Python, RAG, .NET and PostgreSQL. Rows of data move from an Oracle table to a PostgreSQL table.">
 
 <p>
 <a href="https://jesusdionjorge.in"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio"></a>
