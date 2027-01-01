@@ -2,7 +2,7 @@
 
 <p>
 <a href="https://jesusdionjorge.in"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio"></a>
-<a href="https://jesusdionjorge.in/resume/Jesus_Dion_Jorge_Resume.docx"><img src="assets/btn-resume.svg" height="32" alt="Resume"></a>
+<a href="https://jesusdionjorge.in/resume/Jesus_Dion_Jorge_Resume.pdf"><img src="assets/btn-resume.svg" height="32" alt="Resume"></a>
 <a href="https://www.linkedin.com/in/jesus-dion-jorge"><img src="assets/btn-linkedin.svg" height="32" alt="LinkedIn"></a>
 <a href="mailto:jesus.jorge9810@gmail.com"><img src="assets/btn-email.svg" height="32" alt="Email"></a>
 </p>
