@@ -10,6 +10,6 @@
 
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+
 <img src="assets/stack-light.svg" width="100%" alt="C#, ASP.NET Core and PostgreSQL most of all. Also Python, FastAPI, TypeScript, React, Next.js, Node.js, Oracle, MongoDB, Redis, Docker, RAG, Java, AWS, GCP and Linux.">
 </picture>
