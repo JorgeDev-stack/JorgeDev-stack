@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Jesus Dion Jorge, applied AI and software engineer. Python, RAG, .NET and PostgreSQL. Rows of data move from an Oracle table to a PostgreSQL table.">
+<img src="assets/hero.svg" width="100%" alt="Jesus Dion Jorge, applied AI and software engineer. Python, RAG, .NET and PostgreSQL. ">
 
 <p>
 <a href="https://jesusdionjorge.in"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio"></a>
@@ -7,10 +7,7 @@
 <a href="mailto:jesus.jorge9810@gmail.com"><img src="assets/btn-email.svg" height="32" alt="Email"></a>
 </p>
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/thinknexus-dark.svg">
-<img src="assets/thinknexus-light.svg" width="100%" alt="Illustration: a question about a contract is answered with a citation that links to the exact line in the source PDF.">
-</picture>
+
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
